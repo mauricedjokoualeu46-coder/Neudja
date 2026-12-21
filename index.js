@@ -29,7 +29,7 @@ async function startBot() {
   sock.ev.on('creds.update', saveCreds);
 
   if (!sock.authState.creds.registered) {
-    const num = await question('Entre ton numéro WhatsApp avec indicatif (ex: 237690000000) : ');
+    const num = await question('Entre ton numéro WhatsApp avec indicatif (ex: 237683648362) : ');
     const code = await sock.requestPairingCode(num.trim());
     console.log('=================================');
     console.log('TON CODE EST : ' + code);
